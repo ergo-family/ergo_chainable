@@ -1,0 +1,26 @@
+name: ergo_chainable
+description: "Fluent, chainable widget wrappers for Flutter. Swift-inspired, zero dependencies, UI-kit agnostic."
+version: 1.0.0
+
+repository: https://github.com/ergo-family/ergo_chainable
+homepage: https://github.com/ergo-family/ergo_chainable
+issue_tracker: https://github.com/ergo-family/ergo_chainable/issues
+
+topics:
+  - flutter
+  - widgets
+  - chainable
+  - fluent
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
