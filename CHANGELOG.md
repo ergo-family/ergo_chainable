@@ -1,3 +1,22 @@
-## 0.0.1
+## 1.0.0
 
-* TODO: Describe initial release.
+- Initial release of `ergo_chainable`.
+- Added fluent widget wrapper extensions on `Widget`:
+  - **Padding** (3): `.ergoPad()`, `.ergoPadOnly()`, `.ergoPadEdge()`.
+  - **Sizing** (4): `.ergoSized()`, `.ergoWidth()`, `.ergoHeight()`, `.ergoExpanded()`.
+  - **Alignment** (2): `.ergoCenter()`, `.ergoAlign()`.
+  - **Clipping** (2): `.ergoClipRRect()`, `.ergoClipOval()`.
+  - **Background** (1): `.ergoBackground()`.
+  - **Interaction** (1): `.ergoTap()` with 5 feedback modes.
+  - **Visibility** (1): `.ergoOpacity()`.
+  - **Transform** (1): `.ergoRotate()`.
+  - **Safe Area** (1): `.ergoSafeArea()`.
+  - **Box** (1): `.ergoBox()` — focused decoration wrapper.
+- Added `ErgoTapFeedback` enum with 5 modes: `none`, `scale`, `opacity`, `highlight`, `scaleAndOpacity`.
+- Added internal `ErgoTappable` stateful widget for tap feedback (not exported).
+- Added 17 public methods + 1 enum. All methods wrap the receiver in a real Flutter widget.
+- Zero runtime dependencies beyond `flutter/widgets`. No Material, no Cupertino.
+- Chain order is outside-in (SwiftUI convention): the last method is the outermost wrapper.
+- Smart `ergoTap` feedback: defaults to `none` — no surprise animations. Opt in via `feedback:`.
+- `highlight` feedback requires `highlightColor` — asserts in debug, falls back to no-op in release.
+- `ergoBox()` returns the receiver unchanged when called with no decoration parameters.
